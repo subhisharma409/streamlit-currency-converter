@@ -23,4 +23,4 @@ streamlit run app.py
 
 ## 🚀 Live Demo
 
-Coming soon
+[Try here](https://app-currency-converter-wnqqthshzhbjcgwqmpkzen.streamlit.app/)
